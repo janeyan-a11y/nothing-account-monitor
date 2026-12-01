@@ -74,10 +74,10 @@ h1{font-size:1.8rem;margin-bottom:4px;color:#111}
 <body>
 <div class="container">
 <h1>🔍 Nothing Account 社媒舆情看板</h1>
-<div class="subtitle">最后更新: 2026-11-30 08:22 UTC · 4平台监控 · 每日自动刷新</div>
+<div class="subtitle">最后更新: 2026-12-01 16:04 UTC · 4平台监控 · 每日自动刷新</div>
 <div class="translate-bar"><button class="btn-translate" id="btnTranslate" onclick="toggleTranslate()">🌐 翻译成中文</button></div>
-<div class="daily-summary"><strong>📝 今日摘要：</strong>📦 累计 149 条（2022-07-19 ~ 2026-11-29）；📅 今日暂无新数据；📊 近7天: 4 条（负面 0，正面 0）；📆 最近活跃: 2026-11-29, 2026-11-28, 2026-11-25。</div>
-<div class="status-bar"><span class="status-chip">🔴 Reddit: 147天前</span><span class="status-chip">🔴 Nothing Community: 11天前</span><span class="status-chip">🟢 YouTube: 1分钟前</span><span class="status-chip">🔴 Bluesky: 82天前</span></div>
+<div class="daily-summary"><strong>📝 今日摘要：</strong>📦 累计 152 条（2022-07-19 ~ 2026-12-01）；📅 今日 2026-12-01: 2 条；📊 近7天: 7 条（负面 0，正面 1）；📆 最近活跃: 2026-12-01, 2026-11-30, 2026-11-29。</div>
+<div class="status-bar"><span class="status-chip">🔴 Reddit: 148天前</span><span class="status-chip">🔴 Nothing Community: 12天前</span><span class="status-chip">🟢 YouTube: 1分钟前</span><span class="status-chip">🔴 Bluesky: 83天前</span></div>
 <div class="toolbar">
   <input type="text" id="searchInput" placeholder="🔍 搜索关键词..." oninput="applyFilters()">
   <select id="timeFilter" onchange="applyFilters()"><option value="all">全部时间</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="1">今天</option></select>
@@ -92,16 +92,61 @@ h1{font-size:1.8rem;margin-bottom:4px;color:#111}
 </div>
 
 <div class="stats-grid">
-  <div class="stat-card"><div class="number">149</div><div class="label">累计抓取</div></div>
+  <div class="stat-card"><div class="number">152</div><div class="label">累计抓取</div></div>
   <div class="stat-card"><div class="number">0</div><div class="label">今日负面</div></div>
-  <div class="stat-card"><div class="number">4</div><div class="label">本周 <span class="trend-up">↑ +300%</span> (上周 1)</div></div>
-  <div class="stat-card"><div class="number" style="color:#111">20.8%</div><div class="label">负面占比</div></div>
-  <div class="stat-card" style="flex:2;min-width:280px;"><div class="label" style="margin-top:4px;">平台分布</div><div style="margin-top:8px;"><span class="stat-chip pfilter" data-p="YouTube" onclick="filterPlatform('YouTube')">YouTube: 122</span><span class="stat-chip pfilter" data-p="Nothing Community" onclick="filterPlatform('Nothing Community')">Nothing Community: 22</span><span class="stat-chip pfilter" data-p="Bluesky" onclick="filterPlatform('Bluesky')">Bluesky: 2</span><span class="stat-chip pfilter" data-p="Reddit" onclick="filterPlatform('Reddit')">Reddit: 3</span></div></div>
+  <div class="stat-card"><div class="number">7</div><div class="label">本周 <span class="trend-up">↑ +600%</span> (上周 1)</div></div>
+  <div class="stat-card"><div class="number" style="color:#111">20.4%</div><div class="label">负面占比</div></div>
+  <div class="stat-card" style="flex:2;min-width:280px;"><div class="label" style="margin-top:4px;">平台分布</div><div style="margin-top:8px;"><span class="stat-chip pfilter" data-p="YouTube" onclick="filterPlatform('YouTube')">YouTube: 125</span><span class="stat-chip pfilter" data-p="Nothing Community" onclick="filterPlatform('Nothing Community')">Nothing Community: 22</span><span class="stat-chip pfilter" data-p="Bluesky" onclick="filterPlatform('Bluesky')">Bluesky: 2</span><span class="stat-chip pfilter" data-p="Reddit" onclick="filterPlatform('Reddit')">Reddit: 3</span></div></div>
 </div>
-<div class="trend-section"><h3>📊 近 7 天趋势</h3><div class="bar-chart"><div class="bar-col"><div class="bar-value">0</div><div class="bar-fill" style="height:4%"></div><div class="bar-label">11-24</div></div><div class="bar-col"><div class="bar-value">1</div><div class="bar-fill" style="height:50%"></div><div class="bar-label">11-25</div></div><div class="bar-col"><div class="bar-value">0</div><div class="bar-fill" style="height:4%"></div><div class="bar-label">11-26</div></div><div class="bar-col"><div class="bar-value">0</div><div class="bar-fill" style="height:4%"></div><div class="bar-label">11-27</div></div><div class="bar-col"><div class="bar-value">1</div><div class="bar-fill" style="height:50%"></div><div class="bar-label">11-28</div></div><div class="bar-col"><div class="bar-value">2</div><div class="bar-fill" style="height:100%"></div><div class="bar-label">11-29</div></div><div class="bar-col"><div class="bar-value">0</div><div class="bar-fill" style="height:4%"></div><div class="bar-label">11-30</div></div></div></div>
+<div class="trend-section"><h3>📊 近 7 天趋势</h3><div class="bar-chart"><div class="bar-col"><div class="bar-value">1</div><div class="bar-fill" style="height:50%"></div><div class="bar-label">11-25</div></div><div class="bar-col"><div class="bar-value">0</div><div class="bar-fill" style="height:4%"></div><div class="bar-label">11-26</div></div><div class="bar-col"><div class="bar-value">0</div><div class="bar-fill" style="height:4%"></div><div class="bar-label">11-27</div></div><div class="bar-col"><div class="bar-value">1</div><div class="bar-fill" style="height:50%"></div><div class="bar-label">11-28</div></div><div class="bar-col"><div class="bar-value">2</div><div class="bar-fill" style="height:100%"></div><div class="bar-label">11-29</div></div><div class="bar-col"><div class="bar-value">1</div><div class="bar-fill" style="height:50%"></div><div class="bar-label">11-30</div></div><div class="bar-col"><div class="bar-value">2</div><div class="bar-fill" style="height:100%"></div><div class="bar-label">12-01</div></div></div></div>
 <div class="mentions-section">
-  <h3>📋 最新提及 (<span id="mentionCount">149</span> 条)</h3>
-  <div class="mention-card" data-platform="YouTube" data-sentiment="neutral" data-date="2026-11-29" data-tags="#FRP">
+  <h3>📋 最新提及 (<span id="mentionCount">152</span> 条)</h3>
+  <div class="mention-card" data-platform="YouTube" data-sentiment="positive" data-date="2026-12-01" data-tags="#其他">
+  <div class="mention-header">
+    <span class="platform-badge platform-youtube">YouTube</span>
+    <span class="sent-badge sent-positive">😊 正面</span> <span class="topic-tag">#其他</span>
+    <span class="author"><strong>RAKESH KUMAR SAW</strong> <span class="username">@RAKESH KUMAR SAW</span></span>
+    <span class="time">2026-12-01 12:39 UTC</span>
+  </div>
+  <div class="mention-text">nothing phone Edit ✨ #smartphone #nothing #phone #love #nothingphone2unboxing #account
+
+</div>
+  <div class="mention-footer">
+    <span>❤ 0</span><span>🔄 0</span><span>💬 0</span>
+    <a href="https://www.youtube.com/watch?v=WnK2uOSsl6s" target="_blank" class="source-link">查看原文 →</a>
+  </div>
+</div>
+<div class="mention-card" data-platform="YouTube" data-sentiment="neutral" data-date="2026-12-01" data-tags="#密码 #FRP">
+  <div class="mention-header">
+    <span class="platform-badge platform-youtube">YouTube</span>
+    <span class="sent-badge sent-neutral">➖ 中性</span> <span class="topic-tag">#密码</span><span class="topic-tag">#FRP</span>
+    <span class="author"><strong>Jame shirin tech</strong> <span class="username">@Jame shirin tech</span></span>
+    <span class="time">2026-12-01 09:57 UTC</span>
+  </div>
+  <div class="mention-text">Nothing Phone 2 &amp;amp; 2a Hard Reset (No PC) – Forgot Password / Screen Lock Unlock!
+
+In this step-by-step tutorial, learn how to hard reset and unlock your Nothing Phone (2) or Nothing Phone (2a) without a PC.</div>
+  <div class="mention-footer">
+    <span>❤ 0</span><span>🔄 0</span><span>💬 0</span>
+    <a href="https://www.youtube.com/watch?v=vqHO02D0W80" target="_blank" class="source-link">查看原文 →</a>
+  </div>
+</div>
+<div class="mention-card" data-platform="YouTube" data-sentiment="neutral" data-date="2026-11-30" data-tags="#密码 #FRP">
+  <div class="mention-header">
+    <span class="platform-badge platform-youtube">YouTube</span>
+    <span class="sent-badge sent-neutral">➖ 中性</span> <span class="topic-tag">#密码</span><span class="topic-tag">#FRP</span>
+    <span class="author"><strong>Jame shirin tech</strong> <span class="username">@Jame shirin tech</span></span>
+    <span class="time">2026-11-30 13:33 UTC</span>
+  </div>
+  <div class="mention-text">Nothing Phone 1 Hard Reset | Forgot Password, Pin, Pattern Unlock Without PC (Model A063)
+
+In this video, I will show you how to Hard Reset Nothing Phone (1) [Model: A063] and remove/unlock a forgotten Password, PIN, ...</div>
+  <div class="mention-footer">
+    <span>❤ 0</span><span>🔄 0</span><span>💬 0</span>
+    <a href="https://www.youtube.com/watch?v=Z7MAIYISYxQ" target="_blank" class="source-link">查看原文 →</a>
+  </div>
+</div>
+<div class="mention-card" data-platform="YouTube" data-sentiment="neutral" data-date="2026-11-29" data-tags="#FRP">
   <div class="mention-header">
     <span class="platform-badge platform-youtube">YouTube</span>
     <span class="sent-badge sent-neutral">➖ 中性</span> <span class="topic-tag">#FRP</span>
